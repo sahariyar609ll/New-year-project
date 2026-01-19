@@ -1,0 +1,88 @@
+.open-sans-Merriweather {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800px;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+body {
+    margin-left: 140px;
+    margin-right: 140px;
+    margin-top: 50px;
+}
+
+/* banner section styles */
+.banner {
+    background-image: url("images/Banner\ Image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: lightseagreen;
+    border-radius: 16px;
+    text-align: center;
+    padding: 150px 300px;
+    margin-bottom: 120px;
+}
+
+.sub-title {
+    font-size: 32px;
+}
+
+.title {
+    font-size: 72px;
+    font-weight: 900px;
+}
+
+/* discount section styles */
+.discount{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 120px;
+}
+.discount-title{
+    color: #FF0000;
+    font-size: 88px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.discount-description{
+    color: #FF0000;
+    font-size: 24px;
+    font-weight: 600px;
+    margin-bottom: 0px;
+}
+.categories{
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 0px;
+}
+
+/* night party section styles */
+.night-party{
+    display: flex;
+    background-image: url("images/Vectorrr.png");
+    background-repeat: no-repeat;
+    padding: 100px;
+    background-size:unset;
+    border-radius: 20px;
+    justify-content: space-between;
+    width: auto;
+}
+.party-title{
+    font-size: 64px;
+    font-weight: 800px;
+    color: white;
+}
+.party-desctiption{
+    font-size: 18px;
+    color: white;
+}
+.join{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
