@@ -7,7 +7,7 @@
         "wdth" 100;
 }
 
-body {
+header, main {
     margin-left: 140px;
     margin-right: 140px;
     margin-top: 50px;
@@ -66,11 +66,15 @@ body {
     display: flex;
     background-image: url("images/Vectorrr.png");
     background-repeat: no-repeat;
-    padding: 100px;
-    background-size:unset;
+    background-size: cover;
+    background-position: center;
+    width: 1000px;
+    padding: 80px;
     border-radius: 20px;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     width: auto;
+    margin-bottom: 120px;
+    
 }
 .party-title{
     font-size: 64px;
@@ -85,4 +89,162 @@ body {
     font-size: 20px;
     font-weight: bold;
     color: white;
+}
+
+/* hotel section styles */
+.hotel{
+    background-color: lightcoral;
+    padding: 100px 350px;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 120px;
+}
+.color-primary{
+    color: #FF0000;
+}
+.btn-praimary{
+    color: white;
+    background-color: #FF0000;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* ellipse section styles */
+.ellipse-container{
+    display: flex;
+    align-items:center;
+    gap: 20px;
+    background-color: lightgreen;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 120px;
+}
+.ellipse-subtitle{
+    font-size: 24px;
+    color: #FF0000;
+    margin: 0px;
+}
+.ellipse-title{
+    font-size: 48px;
+    font-weight: 900px;
+    margin-bottom: 0px;
+}
+.ellipse-description{
+    color: #070211;
+    margin-bottom: 0px;
+}
+.year{
+    font-size: 48px;
+    font-weight: bold;
+    color: #FF0000;
+}
+.boder-full img{
+    width: 100%;
+}
+.boder-full{
+    border: 10px solid #FF0000;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+/* holiday section styles */
+.holiday{
+    background-image: url("images/Rectangle\ 2.png");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    /* max-height: 1000px; */
+    margin-bottom: 120px;
+}
+.holiday-container-1{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 0 auto;
+    margin-bottom: 10px;
+}
+.holiday-subtitle{
+    font-size: 24px;
+}
+.holiday-title{
+    font-size: 72px;
+    font-weight: 800px;
+}
+.holiday-title span{
+    color: #FF0000;
+}
+.holiday-container-2{
+    display: flex;
+}
+.holiday-container-2 img{
+    width: 60%;
+}
+/* product section styles */
+.product-subtitle{
+    color: #FF0000;
+    font-size: 24px;
+    font-weight: 500px;
+}
+.product-img-container{
+    display: flex;
+    flex-direction: column;
+}
+.product{
+    margin-bottom: 120px;
+}
+.product-img-container img{
+    width: 32%;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+/* subscribe section styels */
+.Subscribe{
+    background-color: rgb(228, 210, 208);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 120px;
+    height: 600px;
+}
+.Subscribe-title{
+    font-size: 48px;
+    font-weight: 800px;
+}
+.subscribe-btn{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.subscribe-btn input{
+    border-radius: 30px;
+    border: none;
+    padding: 10px;
+}
+.subscribe-btn button{
+    padding: 0 28px;
+}
+/* footer section styles */
+footer{
+    background-color: black;
+    color: white;
+    margin: 0 auto;
+    padding: 140px;
+    font-size: 24px;
+    /* height: 500px; */
+    /* margin-bottom: 10px; */
+}
+.part-1{
+    display: flex;
+    justify-content: space-between;
+    /* text-align: center; */
+    align-items: center;
+}
+.part-2{
+    text-align: center;
+}
+.part-3{
+    display: flex;
+    justify-content: space-between;
 }
